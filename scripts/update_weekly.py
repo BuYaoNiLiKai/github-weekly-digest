@@ -57,6 +57,8 @@ TRANSLATIONS: dict[str, str] = {
     "pbakaus/impeccable": "面向编程智能体的设计指导工具，可润色界面、开展设计评审和审计，减少套路化的 AI 设计。",
     "shiyu-coder/Kronos": "面向金融市场数据的基础模型，学习和建模金融市场序列。",
     "addyosmani/agent-skills": "面向 AI 编程智能体的生产级工程技能。",
+    "n8n-io/nod": "n8n 出品的开源个人智能体，能在本机操作电脑、处理账单、准备通话和取消试用，并会在执行前征求确认。",
+    "obsidianmd/obsidian-skills": "教智能体使用 Obsidian，以及 Markdown、Bases、JSON Canvas 等开放格式.",
 }
 
 
