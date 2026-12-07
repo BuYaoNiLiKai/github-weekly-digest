@@ -59,6 +59,16 @@ TRANSLATIONS: dict[str, str] = {
     "addyosmani/agent-skills": "面向 AI 编程智能体的生产级工程技能。",
     "n8n-io/nod": "n8n 出品的开源个人智能体，能在本机操作电脑、处理账单、准备通话和取消试用，并会在执行前征求确认。",
     "obsidianmd/obsidian-skills": "教智能体使用 Obsidian，以及 Markdown、Bases、JSON Canvas 等开放格式.",
+    "anthropics/formal-math": "Anthropic 发布的 Lean 4 形式化数学证明项目集合，包含多个经机器检查的数学与计算机科学定理。",
+    "p-e-w/heretic": "免训练修改大语言模型行为的工具，可用于移除审查、抑制冗余内容并减少迎合性回答。",
+    "VoltAgent/awesome-design-md": "收集主流品牌设计系统的 DESIGN.md 文件，供编程智能体按指定风格生成界面。",
+    "zhouxiaoka/autoclip": "本地优先的开源 AI 视频剪辑工具，可从长视频生成短片、字幕、封面和发布文案。",
+    "cathrynlavery/diagram-design": "面向编程智能体的编辑风格图示设计工具，提供 54 种图表类型，并生成独立 HTML 与 SVG。",
+    "stablyai/orca": "用自己的订阅运行一组智能体，可在桌面、手机或远程环境中使用。",
+    "yc-software/qm": "面向团队的多人协作智能体编排框架。",
+    "cursor/plugins": "Cursor 插件规范与官方插件集合。",
+    "thesysdev/openui": "生成式界面的开放标准，帮助应用以统一方式呈现智能体生成的交互界面。",
+    "mjmirza/app-store-compliance": "App Store 和 Google Play 上架合规工具包，包含常见拒审问题、提交前检查及编程智能体技能。",
 }
 
 
