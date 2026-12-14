@@ -5,27 +5,30 @@
 榜单按 GitHub 的周榜顺序整理，展示最近 **7 天**新增 Star 和项目简介。周榜是滚动周期，不是自然周。
 
 <!-- latest-digest:start -->
-## 🏆 最新周榜 · 2026-12-07
+## 🏆 最新周榜 · 2026-12-14
 
-**抓取时间：** 2026-12-07 17:13（北京时间） · **收录项目：** 15 个 · [查看 GitHub Trending](https://github.com/trending?since=weekly)
+**抓取时间：** 2026-12-14 23:01（北京时间） · **收录项目：** 18 个 · [查看 GitHub Trending](https://github.com/trending?since=weekly)
 
 | 排名 | 项目 | 本周新增 | 语言 | 项目简介 |
 |:---:|---|---:|---|---|
-| 01 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | ⭐ +949 | Lean | Anthropic 发布的 Lean 4 形式化数学证明项目集合，包含多个经机器检查的数学与计算机科学定理。 |
-| 02 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | ⭐ +5,939 | 未标注语言 | 收集主流品牌设计系统的 DESIGN.md 文件，供编程智能体按指定风格生成界面。 |
-| 03 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | ⭐ +2,057 | Python | 免训练修改大语言模型行为的工具，可用于移除审查、抑制冗余内容并减少迎合性回答。 |
-| 04 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | ⭐ +4,233 | Python | 跨 Reddit、X、YouTube、Hacker News、Polymarket 和网页研究主题，再生成有来源依据的总结。 |
-| 05 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | ⭐ +4,162 | Python | 本地优先的开源 AI 视频剪辑工具，可从长视频生成短片、字幕、封面和发布文案。 |
-| 06 | [stablyai/orca](https://github.com/stablyai/orca) | ⭐ +15,240 | TypeScript | 用自己的订阅运行一组智能体，可在桌面、手机或远程环境中使用。 |
-| 07 | [thesysdev/openui](https://github.com/thesysdev/openui) | ⭐ +3,232 | TypeScript | 生成式界面的开放标准，帮助应用以统一方式呈现智能体生成的交互界面。 |
-| 08 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | ⭐ +7,983 | Python | 用于错误搜寻和外部红队工作的 Claude Code 技能包 - 85 项技能、16 个斜线命令、涵盖 24 个核心漏洞类别的 681 个披露报告模式，以及企业身份 + 基础设施攻击矩阵。 |
-| 09 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | ⭐ +2,822 | C++ | A lightweight, cross-platform remote desktop software with support for Web Client access &#124; 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 |
-| 10 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | ⭐ +4,658 | HTML | 面向编程智能体的编辑风格图示设计工具，提供 54 种图表类型，并生成独立 HTML 与 SVG。 |
-| 11 | [obra/superpowers](https://github.com/obra/superpowers) | ⭐ +5,642 | Shell | 面向智能体的软件开发技能框架与方法论，帮助智能体按步骤协作完成开发。 |
-| 12 | [yc-software/qm](https://github.com/yc-software/qm) | ⭐ +405 | TypeScript | 面向团队的多人协作智能体编排框架。 |
-| 13 | [cursor/plugins](https://github.com/cursor/plugins) | ⭐ +1,798 | TypeScript | Cursor 插件规范与官方插件集合。 |
-| 14 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | ⭐ +724 | C++ | 比特币核心集成/暂存树 |
-| 15 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | ⭐ +2,853 | TypeScript | 适配 Stitch MCP 的智能体技能库，兼容多种编程智能体。 |
+| 01 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | ⭐ +8,800 | Rust | 开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。 |
+| 02 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | ⭐ +3,596 | JavaScript | 免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。 |
+| 03 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | ⭐ +4,981 | Python | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
+| 04 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | ⭐ +5,251 | Python | 代理技能：将任何流程、想法或问题设计到 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个 |
+| 05 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | ⭐ +3,924 | Python | 红队自主黑客代理 |
+| 06 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | ⭐ +3,397 | C++ | 针对 NVIDIA Blackwell 优化的本地推理引擎 |
+| 07 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | ⭐ +2,340 | TypeScript | 开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。 |
+| 08 | [stablyai/orca](https://github.com/stablyai/orca) | ⭐ +19,830 | TypeScript | 用自己的订阅运行一组智能体，可在桌面、手机或远程环境中使用。 |
+| 09 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | ⭐ +9,653 | C++ | 任何消费类硬件上的大人工智能模型：适用于 Windows / Linux / Mac 的一键安装。 Strata 推理引擎支持所有 Intel、AMD、Nvidia 和 Apple 硬件。 |
+| 10 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | ⭐ +3,362 | TypeScript | 适用于桌面的一体化本地 AI 工作室：在一个免费的开源应用程序中生成聊天、图像和视频以及编码代理。 Windows 和 Linux。无需 Docker、无需终端、无需云。 |
+| 11 | [thesysdev/openui](https://github.com/thesysdev/openui) | ⭐ +4,643 | TypeScript | 生成式界面的开放标准，帮助应用以统一方式呈现智能体生成的交互界面。 |
+| 12 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | ⭐ +2,418 | Python | 用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。 |
+| 13 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | ⭐ +2,385 | Python | GitHub 尚未提供项目简介。 |
+| 14 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | ⭐ +7,709 | Python | 事后诸葛亮：代理记忆可以学习 |
+| 15 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | ⭐ +404 | Python | Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。 |
+| 16 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | ⭐ +5,253 | JavaScript | 将任何想法、计划或代码库转化为交互式图表或一页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。克劳德代码、法典、光标等的特工技能。 |
+| 17 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | ⭐ +2,271 | Python | Sellbird（以前称为 Harvey）：在 Claude 或 ChatGPT 计划上运行的开源外展平台。寻找公司和决策者，验证电子邮件，撰写个人冷电子邮件，发送并处理回复。 |
+| 18 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | ⭐ +1,582 | Swift | 跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。 |
 <!-- latest-digest:end -->
 
 ## 🗂️ 历史周报
