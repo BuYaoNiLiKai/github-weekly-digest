@@ -69,7 +69,23 @@ TRANSLATIONS: dict[str, str] = {
     "cursor/plugins": "Cursor 插件规范与官方插件集合。",
     "thesysdev/openui": "生成式界面的开放标准，帮助应用以统一方式呈现智能体生成的交互界面。",
     "mjmirza/app-store-compliance": "App Store 和 Google Play 上架合规工具包，包含常见拒审问题、提交前检查及编程智能体技能。",
+    "BitterSecurity/Decepticon": "面向授权安全评估的自主红队智能体。",
+    "twobirdsfly/Hentai-Park": "跨平台成人内容聚合客户端，支持搜索、阅读播放、订阅与离线下载。",
+    "openai/plugins": "OpenAI 的 Codex 插件示例合集，涵盖设计、知识管理和应用开发等场景。",
+    "mksglu/context-mode": "本地编程智能体插件，通过沙箱和 SQLite 搜索管理工具输出，减少上下文占用。",
+    "shanraisshan/claude-code-best-practice": "整理 Claude Code 的最佳实践、智能体、命令、技能和编排工作流。",
+    "Ray-lea/Argus": "基于 Rust 和 GPUI 的现代 Windows 任务管理器。",
+    "langbot-app/LangBot": "将 AI 助手接入微信、飞书、QQ、Telegram 等聊天平台，支持工作流与插件。",
+    "magnitudedev/magnitude": "开源本地推理引擎，可将模型分布到 GPU、内存和 SSD，在多种 Mac 与 PC 硬件上运行。",
+    "NousResearch/hermes-agent": "具备记忆和可复用技能的智能体，可在终端及多个聊天平台继续任务。",
+    "google-gemini/gemini-skills": "面向 Gemini API、SDK 和模型交互的智能体技能库。",
+    "zed-industries/gpui": "Zed 团队开发的 Rust 图形界面框架，支持 GPU 加速。",
+    "DietrichGebert/ponytail": "帮助 AI 编程智能体优先复用和精简代码，减少过度设计。",
+    "jesdga95/basalt": "针对 NVIDIA Blackwell 优化的本地大语言模型推理引擎。",
+    "koala73/worldmonitor": "开源全球信息监测看板与 API，汇总地缘政治、航运、市场等数据，并提供 MCP 接口。",
 }
+
+TRANSLATIONS_CASEFOLDED = {key.casefold(): value for key, value in TRANSLATIONS.items()}
 
 
 def clean_text(value: str) -> str:
@@ -78,8 +94,8 @@ def clean_text(value: str) -> str:
 
 def translate_description(repo: str, description: str) -> str:
     """Return a Chinese description, using curated text or machine translation."""
-    if repo in TRANSLATIONS:
-        return TRANSLATIONS[repo]
+    if repo.casefold() in TRANSLATIONS_CASEFOLDED:
+        return TRANSLATIONS_CASEFOLDED[repo.casefold()]
     if not description:
         return "GitHub 尚未提供项目简介。"
     has_chinese = bool(re.search(r"[\u4e00-\u9fff]", description))
@@ -199,6 +215,11 @@ def update_readme(items: list[dict[str, str]], captured_at: datetime) -> None:
     before, remainder = readme.split(start_marker)
     _, after = remainder.split(end_marker)
     updated = f"{before}{start_marker}\n{render_readme_section(items, captured_at)}\n{end_marker}{after}"
+    history_heading = "## 🗂️ 历史周报\n\n"
+    date_label = captured_at.strftime("%Y-%m-%d")
+    history_link = f"- [{date_label} 周榜归档](reports/{date_label}.md)\n"
+    if history_heading in updated and history_link not in updated:
+        updated = updated.replace(history_heading, history_heading + history_link, 1)
     readme_path.write_text(updated, encoding="utf-8")
 
 
