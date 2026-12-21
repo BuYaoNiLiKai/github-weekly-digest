@@ -7,26 +7,25 @@
 <!-- latest-digest:start -->
 ## 🏆 最新周榜 · 2026-12-21
 
-**快照时间：** 2026-12-20 15:38（北京时间） · **收录项目：** 16 个 · [GitHub Trending](https://github.com/trending?since=weekly) · [快照来源](https://githubtrending.today/weekly/)
+**抓取时间：** 2026-12-21 14:38（北京时间） · **收录项目：** 15 个 · [查看 GitHub Trending](https://github.com/trending?since=weekly)
 
 | 排名 | 项目 | 本周新增 | 语言 | 项目简介 |
 |:---:|---|---:|---|---|
-| 01 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | ⭐ +9,188 | Python | 面向授权安全评估的自主红队智能体。 |
-| 02 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | ⭐ +11,441 | TypeScript | 跨平台成人内容聚合客户端，支持搜索、阅读播放、订阅与离线下载。 |
-| 03 | [openai/plugins](https://github.com/openai/plugins) | ⭐ +3,634 | JavaScript | OpenAI 的 Codex 插件示例合集，涵盖设计、知识管理和应用开发等场景。 |
-| 04 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | ⭐ +5,515 | JavaScript | 本地编程智能体插件，通过沙箱和 SQLite 搜索管理工具输出，减少上下文占用。 |
-| 05 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | ⭐ +4,166 | HTML | 整理 Claude Code 的最佳实践、智能体、命令、技能和编排工作流。 |
-| 06 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | ⭐ +11,610 | Rust | 基于 Rust 和 GPUI 的现代 Windows 任务管理器。 |
-| 07 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | ⭐ +2,531 | Python | 将 AI 助手接入微信、飞书、QQ、Telegram 等聊天平台，支持工作流与插件。 |
-| 08 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | ⭐ +4,755 | Rust | 开源本地推理引擎，可将模型分布到 GPU、内存和 SSD，在多种 Mac 与 PC 硬件上运行。 |
-| 09 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ +3,944 | Python | 具备记忆和可复用技能的智能体，可在终端及多个聊天平台继续任务。 |
-| 10 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | ⭐ +1,443 | Python | 面向金融市场数据的基础模型，学习和建模金融市场序列。 |
-| 11 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | ⭐ +1,508 | Python | 面向 Gemini API、SDK 和模型交互的智能体技能库。 |
-| 12 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | ⭐ +2,226 | Rust | Zed 团队开发的 Rust 图形界面框架，支持 GPU 加速。 |
-| 13 | [stablyai/orca](https://github.com/stablyai/orca) | ⭐ +19,157 | TypeScript | 用自己的订阅运行一组智能体，可在桌面、手机或远程环境中使用。 |
-| 14 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ⭐ +6,668 | JavaScript | 帮助 AI 编程智能体优先复用和精简代码，减少过度设计。 |
-| 15 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | ⭐ +2,194 | C++ | 针对 NVIDIA Blackwell 优化的本地大语言模型推理引擎。 |
-| 16 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | ⭐ +2,563 | TypeScript | 开源全球信息监测看板与 API，汇总地缘政治、航运、市场等数据，并提供 MCP 接口。 |
+| 01 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | ⭐ +9,491 | Python | 面向授权安全评估的自主红队智能体。 |
+| 02 | [openai/plugins](https://github.com/openai/plugins) | ⭐ +3,746 | JavaScript | OpenAI 的 Codex 插件示例合集，涵盖设计、知识管理和应用开发等场景。 |
+| 03 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | ⭐ +4,495 | HTML | 整理 Claude Code 的最佳实践、智能体、命令、技能和编排工作流。 |
+| 04 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | ⭐ +10,070 | TypeScript | 跨平台成人内容聚合客户端，支持搜索、阅读播放、订阅与离线下载。 |
+| 05 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | ⭐ +11,319 | Rust | 基于 Rust 和 GPUI 的现代 Windows 任务管理器。 |
+| 06 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | ⭐ +4,287 | TypeScript | 在您的编码代理的指导下，通过代码进行电影放映和动作设计。 |
+| 07 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | ⭐ +4,725 | JavaScript | 本地编程智能体插件，通过沙箱和 SQLite 搜索管理工具输出，减少上下文占用。 |
+| 08 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | ⭐ +1,662 | Go | 单个二进制文件中的开源、自托管客户支持台。 Intercom、Zendesk、Chatwoot 的轻量级替代品。 |
+| 09 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | ⭐ +2,090 | Python | 面向 Gemini API、SDK 和模型交互的智能体技能库。 |
+| 10 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | ⭐ +4,510 | Rust | 开源本地推理引擎，可将模型分布到 GPU、内存和 SSD，在多种 Mac 与 PC 硬件上运行。 |
+| 11 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | ⭐ +3,706 | Python | 具备记忆和可复用技能的智能体，可在终端及多个聊天平台继续任务。 |
+| 12 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | ⭐ +1,952 | Python | 将 AI 助手接入微信、飞书、QQ、Telegram 等聊天平台，支持工作流与插件。 |
+| 13 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | ⭐ +1,507 | Python | 面向金融市场数据的基础模型，学习和建模金融市场序列。 |
+| 14 | [mattpocock/skills](https://github.com/mattpocock/skills) | ⭐ +7,773 | Shell | 为软件工程师准备的一组智能体技能，来自 Matt Pocock 的 .agents 配置目录。 |
+| 15 | [stablyai/orca](https://github.com/stablyai/orca) | ⭐ +19,558 | TypeScript | 用自己的订阅运行一组智能体，可在桌面、手机或远程环境中使用。 |
 <!-- latest-digest:end -->
 
 ## 🗂️ 历史周报
